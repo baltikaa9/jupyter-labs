@@ -8,9 +8,11 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "empiricaldist>=0.10.0",
     "jupyterlab>=4.6.5",
     "matplotlib>=3.11.2",
     "networkx>=3.7",
+    "scipy>=1.18.1",
     "seaborn>=0.13.2",
 ]
 
